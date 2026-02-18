@@ -1,0 +1,42 @@
+/* Estilo general */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Títulos */
+h1 {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Contenedor */
+.container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Botones */
+.btn {
+    min-width: 120px;
+}
+
+/* Footer */
+footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
